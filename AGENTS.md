@@ -169,7 +169,7 @@ Work loop:
 Correctness to requirements > consistency with decisions > testability > stability > maintainability > small commits.
 
 ## Project specifics
-- **Tech stack:** TypeScript 5.9.3 (ES2022), React 19.1.1 + react-dom, Vite 7.1.12 (`@vitejs/plugin-react`), Zustand 5.0.8 (state), Tailwind CSS 3.4.17 (+ PostCSS/Autoprefixer). Tests: Vitest 3.2.4 (jsdom) + Playwright 1.55.1 (e2e). Lint: ESLint 9 flat config + typescript-eslint 8.45; Prettier 3.6.2. **Node ≥ 22**.
+- **Tech stack:** TypeScript 5.9.3 (ES2022), React 19.1.1 + react-dom, Vite 7.1.12 (`@vitejs/plugin-react`), Zustand 5.0.8 (state), Tailwind CSS 3.4.17 (+ PostCSS/Autoprefixer). Tests: Vitest 3.2.4 (jsdom) + Playwright 1.66.1 (e2e). Lint: ESLint 9 flat config + typescript-eslint 8.45; Prettier 3.6.2. **Node ≥ 22**.
 - **Build commands (Windows/PowerShell):** `npm run build` (`tsc -b && vite build`); production preview: `npm run preview`.
 - **Run commands (Windows/PowerShell):** `npm run dev` (Vite dev server, default port 5173).
 - **Test commands (Windows/PowerShell):** `npm run test` (`vitest run`); coverage `npm run test:coverage`; e2e `npm run test:e2e`; full verification gate `npm run verify` (test → lint → build).
